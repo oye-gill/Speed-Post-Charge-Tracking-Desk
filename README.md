@@ -96,8 +96,3 @@ The objective of this project is to understand how inheritance, function overrid
 - Add search functionality for previous bookings.
 - Store booking details in a file.
 - Add a proper tracking system.
-
----
-
-**Project Type:** C++ Mini Project  
-**Domain:** Courier Management System
