@@ -20,6 +20,8 @@ public:
         return (mode=="Speed" ? 30 : 0) + reg*20 + ack*10;
     }
 
+    string getName() { return name; }  // Added
+
     virtual double charge()=0;
     virtual string type()=0;
     string getZone() { return zone; }
@@ -72,7 +74,8 @@ void printReceipt(Article *a) {
 
 void printReceipt(Article *a, int detail) {
     cout << "\n===== COURIER RECEIPT =====\n";
-    cout << "Customer: " << a->type() << endl;
+    cout << "Customer: " << a->getName() << endl;  // Updated
+    cout << "Article: " << a->type() << endl;      // Added
     cout << fixed << setprecision(2);
     printReceipt(a);
     cout << "===========================\n";
